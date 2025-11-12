@@ -1,0 +1,154 @@
+.contact {
+  background: white;
+  padding: 100px 20px;
+}
+
+.contact-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-top: 20px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-subtitle {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2C2C2C;
+  margin-bottom: 20px;
+}
+
+.contact-description {
+  font-size: 18px;
+  color: #5A5A5A;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  background: #F9FCFA;
+  border-radius: 10px;
+  border: 1px solid #E5F0EB;
+  text-decoration: none;
+  color: #2C2C2C;
+  transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+  background: #5B9279;
+  border-color: #5B9279;
+  color: white;
+  transform: translateX(5px);
+}
+
+.social-link span {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2C2C2C;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 14px 16px;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  border: 1px solid #E5F0EB;
+  border-radius: 8px;
+  background: #F9FCFA;
+  color: #2C2C2C;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #5B9279;
+  background: white;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submit-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #5B9279;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.submit-button:hover {
+  background: #4A7C65;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(91, 146, 121, 0.3);
+}
+
+.submit-button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 80px 20px;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-subtitle {
+    font-size: 24px;
+  }
+
+  .contact-description {
+    font-size: 16px;
+  }
+}
